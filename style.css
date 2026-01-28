@@ -1,0 +1,15 @@
+#home {
+    height: 100vh;
+    background: linear-gradient(to left, #f5bbba, #98dbaf);
+    color: white;
+}
+
+#skills {
+    margin-top: 70px;
+}
+#about{
+    height: 100vh;
+    background: linear-gradient(to right, #f5bbba, #98dbaf);
+    color: white;
+    margin-bottom: 70px;
+}
